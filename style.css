@@ -862,3 +862,126 @@ textarea {
     }
 
 }
+/* =========================================
+   CONTACTO
+========================================= */
+
+.contact {
+    max-width: 900px;
+}
+
+
+.contact-options {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 25px;
+
+}
+
+
+.contact-card {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 20px;
+
+    padding: 35px;
+
+    background: var(--card);
+
+    border: 1px solid var(--border);
+
+    border-radius: 16px;
+
+    transition: 0.3s;
+
+}
+
+
+.contact-card:hover {
+
+    transform: translateY(-5px);
+
+    border-color:
+        rgba(0, 212, 255, 0.35);
+
+}
+
+
+.contact-icon {
+
+    width: 60px;
+
+    height: 60px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 14px;
+
+    font-size: 2rem;
+
+    background:
+        rgba(0, 212, 255, 0.08);
+
+}
+
+
+.instagram-icon {
+
+    color: #ffffff;
+
+}
+
+
+.contact-info h3 {
+
+    font-size: 1.3rem;
+
+    margin-bottom: 8px;
+
+}
+
+
+.contact-info p {
+
+    color: var(--text-secondary);
+
+    margin-bottom: 12px;
+
+}
+
+
+.contact-detail {
+
+    color: var(--primary);
+
+    font-weight: 700;
+
+    word-break: break-word;
+
+}
+
+
+/* ===== CONTACTO EN MÓVIL ===== */
+
+@media (max-width: 650px) {
+
+    .contact-options {
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
